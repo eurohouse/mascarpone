@@ -1643,6 +1643,20 @@
         "title": "Rihanna",
         "weight": 60
     },
+    "Rita Ora Рита Ора (Model Модель)": {
+        "birthday": "November 26, 1990",
+        "country": "XK",
+        "height": 1.66,
+        "language": {
+            "RU": {
+                "title": "Рита Ора"
+            }
+        },
+        "shoe_size": 8,
+        "sizes": "86-64-89",
+        "title": "Rita Ora",
+        "weight": 55
+    },
     "Roman Empire Римская империя": {
         "avatar": "RomanEmpire",
         "country": "IT",
